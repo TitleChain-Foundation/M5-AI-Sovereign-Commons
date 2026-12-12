@@ -22,3 +22,17 @@ html[data-m5-public-focus=true] main:not(#m5-focused-main),html[data-m5-public-f
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* Commons public-interest entry point: preserves the full searchable app behind its existing routes. */
+.m5-focus-public-hero{grid-template-columns:minmax(0,1fr);max-width:980px;margin:auto;padding:40px 0 26px}
+.m5-focus-public-hero h1{font-size:clamp(38px,5.5vw,68px);max-width:900px}
+.m5-focus-current{border-top:1px solid #d6dee8;padding-top:20px}
+.m5-focus-current>h2{font-size:clamp(23px,3vw,31px);margin:5px 0 18px}
+.m5-focus-current-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.m5-focus-current-grid article{border:1px solid #d6dee8;border-radius:15px;padding:22px;background:#fff;min-width:0}
+.m5-focus-current-grid h3{font-size:22px;line-height:1.25;margin:10px 0}
+.m5-focus-current-grid p:not(.m5-focus-label){font-size:15px}
+.m5-focus-current-grid a{color:#166c79;font-weight:700;text-underline-offset:4px}
+.m5-focus-quicklinks{display:flex;flex-wrap:wrap;gap:14px 25px;border-top:1px solid #d6dee8;margin-top:28px;padding-top:20px}
+.m5-focus-quicklinks a{font-size:15px;color:#166c79}
+@media(max-width:760px){.m5-focus-current-grid{grid-template-columns:1fr}.m5-focus-public-hero{padding:20px 0 12px}}
