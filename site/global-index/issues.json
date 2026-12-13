@@ -1,0 +1,68 @@
+[
+  {
+    "id": "trace",
+    "jurisdiction": "US federal",
+    "institution": "House Energy and Commerce",
+    "evidence": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
+    "classification": "introduced bill",
+    "publication_id": "strategic-policy-framework-dec11-2026",
+    "research": "https://m5labs-8770fb.gitlab.io/research/",
+    "participation": "../observatory/participate/",
+    "m5fifty_domains": [
+      "Science and technological development",
+      "Governance and institutional accountability"
+    ],
+    "indicator_ids": [],
+    "review": "Pending approval of M5-CV credentialed reviewer."
+  },
+  {
+    "id": "baaja",
+    "jurisdiction": "US federal",
+    "institution": "US Congress",
+    "evidence": "https://www.archives.gov/federal-register/laws/current.html",
+    "classification": "enacted law",
+    "publication_id": "hr2347-enacted",
+    "research": "https://m5labs-8770fb.gitlab.io/research/",
+    "participation": "../observatory/participate/",
+    "m5fifty_domains": [
+      "Energy and infrastructure",
+      "Housing, land and real estate",
+      "Labor and productive capacity",
+      "Environmental sustainability"
+    ],
+    "indicator_ids": [],
+    "review": "Pending approval of M5-CV credentialed reviewer."
+  },
+  {
+    "id": "sec",
+    "jurisdiction": "US federal",
+    "institution": "US Securities and Exchange Commission",
+    "evidence": "/sec-observatory/",
+    "classification": "public comment",
+    "publication_id": "2026-10-03-s7-2026-30",
+    "research": "https://m5labs-8770fb.gitlab.io/research/",
+    "participation": "../observatory/participate/",
+    "m5fifty_domains": [
+      "Finance and economic participation",
+      "Governance and institutional accountability"
+    ],
+    "indicator_ids": [],
+    "review": "Pending approval of M5-CV credentialed reviewer."
+  },
+  {
+    "id": "scaa",
+    "jurisdiction": "US federal",
+    "institution": "TitleChain Foundation",
+    "evidence": "https://github.com/TitleChain-Foundation/icsn-standards/blob/c130c301825f2e4f952ee2b2881ff94ab4dd1a70/legislation/sovereign-compute-access-act/OFFICIAL-TEXT.md",
+    "classification": "model proposal",
+    "publication_id": "scaa",
+    "research": "https://m5labs-8770fb.gitlab.io/research/",
+    "participation": "../observatory/participate/",
+    "m5fifty_domains": [
+      "Energy and infrastructure",
+      "Science and technological development"
+    ],
+    "indicator_ids": [],
+    "review": "Pending approval of M5-CV credentialed reviewer."
+  }
+]

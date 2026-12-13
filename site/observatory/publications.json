@@ -1,0 +1,197 @@
+{
+  "as_of": "2026-12-12",
+  "scope": "Commons records in this edition. Dates may identify a snapshot. Source records govern filing and publication status.",
+  "repository": "https://github.com/TitleChain-Foundation/M5-AI-Sovereign-Commons/tree/main/",
+  "records": [
+    {
+      "id": "strategic-policy-framework-dec11-2026",
+      "category": "legislative",
+      "source": "records.json#/records/0",
+      "status": "SENT_COPY_VERIFIED",
+      "version_history": [
+        "2026-12-11"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    },
+    {
+      "id": "hr2347-enacted",
+      "category": "legislative",
+      "source": "records.json#/records/1",
+      "status": "ENACTED",
+      "version_history": [
+        "2026-12-12"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    },
+    {
+      "id": "scaa",
+      "category": "legislative",
+      "source": "records.json#/records/2",
+      "status": "NOT_INTRODUCED",
+      "version_history": [
+        "Draft v2, revised November 18, 2026"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    },
+    {
+      "id": "hr2347-house",
+      "category": "legislative",
+      "source": "records.json#/records/3",
+      "status": "HOUSE_ENGROSSED_TEXT",
+      "version_history": [
+        "BILLS-119hr2347eh"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    },
+    {
+      "id": "hr2347-senate",
+      "category": "legislative",
+      "source": "records.json#/records/4",
+      "status": "PASSED_SENATE_AS_AMENDED",
+      "version_history": [
+        "BILLS-119hr2347eas"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    },
+    {
+      "id": "baaja-house-discussion-draft",
+      "category": "legislative",
+      "source": "records.json#/records/5",
+      "status": "NOT_INTRODUCED",
+      "version_history": [
+        "Discussion draft, November 21, 2026"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    },
+    {
+      "id": "baaja-review-evidence",
+      "category": "legislative",
+      "source": "records.json#/records/6",
+      "status": "FIRST_PASS_SCREENING",
+      "version_history": [
+        "First-pass evidence report, November 21, 2026"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    },
+    {
+      "id": "baaja-public-review-01",
+      "category": "legislative",
+      "source": "records.json#/records/7",
+      "status": "OPEN_FOR_PUBLIC_REVIEW",
+      "version_history": [
+        "Public Review No. 1, November 21, 2026"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    },
+    {
+      "id": "companion-209h",
+      "category": "legislative",
+      "source": "records.json#/records/8",
+      "status": "NOT_INTRODUCED",
+      "version_history": [
+        "Standalone companion discussion draft (209(h) text), November 21, 2026"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    },
+    {
+      "id": "companion-209i",
+      "category": "legislative",
+      "source": "records.json#/records/9",
+      "status": "NOT_INTRODUCED",
+      "version_history": [
+        "Standalone companion discussion draft (209(i) text), November 21, 2026"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    },
+    {
+      "id": "2026-09-23-supplemental-comment",
+      "category": "regulatory",
+      "source": "sec-public-input/foundation-submissions/2026-09-23-supplemental-comment",
+      "status": "See filing evidence in source",
+      "version_history": [
+        "2026-09-23"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    },
+    {
+      "id": "2026-10-03-s7-2026-30",
+      "category": "regulatory",
+      "source": "sec-public-input/foundation-submissions/2026-10-03-s7-2026-30",
+      "status": "See filing evidence in source",
+      "version_history": [
+        "2026-10-03"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    },
+    {
+      "id": "2026-10-03-s7-2026-35",
+      "category": "regulatory",
+      "source": "sec-public-input/foundation-submissions/2026-10-03-s7-2026-35",
+      "status": "See filing evidence in source",
+      "version_history": [
+        "2026-10-03"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    },
+    {
+      "id": "governance",
+      "category": "governance",
+      "source": "GOVERNANCE.md",
+      "status": "Repository reference",
+      "version_history": [
+        "c7fc9c5fb15c81a4208926c506a12d1652d46f24"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    },
+    {
+      "id": "iam-research",
+      "category": "scientific",
+      "source": "research/m5-iam-research-release/README.md",
+      "status": "Draft for review",
+      "version_history": [
+        "fd0372f9a46e7fd177021643bee189d68999bec6"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    },
+    {
+      "id": "standards",
+      "category": "standards",
+      "source": "docs/OPEN-STANDARDS-EVIDENCE-REGISTRY.md",
+      "status": "Draft for review",
+      "version_history": [
+        "53b59f537fad686886d022ff587bf0d9ea08c05d"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    },
+    {
+      "id": "commons",
+      "category": "public commons",
+      "source": "README.md",
+      "status": "Repository reference",
+      "version_history": [
+        "d58041e2257911a70393c77b823ab0a36b2832a4"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    },
+    {
+      "id": "economic-classification",
+      "category": "economic",
+      "source": "docs/M5-TRANSACTION-FOOTPRINT-AND-ECONOMIC-CLASSIFICATION.md",
+      "status": "Draft for review",
+      "version_history": [
+        "66b5bd3dcb2312377bac98e2f9ad09fc23898784"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    },
+    {
+      "id": "patent-notice",
+      "category": "technical disclosures",
+      "source": "PATENT-NOTICE.md",
+      "status": "Repository reference",
+      "version_history": [
+        "ef9feb14b1a61c3ea49dd2aaa3bc613d72af37f9"
+      ],
+      "review": "Pending approval of M5-CV credentialed reviewer."
+    }
+  ]
+}
