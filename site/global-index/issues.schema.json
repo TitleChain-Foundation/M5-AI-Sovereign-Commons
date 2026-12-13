@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "jurisdiction",
+      "institution",
+      "evidence",
+      "classification",
+      "publication_id",
+      "research",
+      "participation",
+      "m5fifty_domains",
+      "indicator_ids",
+      "review"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "jurisdiction": {
+        "type": "string",
+        "minLength": 1
+      },
+      "institution": {
+        "type": "string",
+        "minLength": 1
+      },
+      "evidence": {
+        "type": "string",
+        "minLength": 1
+      },
+      "classification": {
+        "type": "string",
+        "minLength": 1
+      },
+      "publication_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "research": {
+        "type": "string",
+        "minLength": 1
+      },
+      "participation": {
+        "type": "string",
+        "minLength": 1
+      },
+      "m5fifty_domains": {
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "enum": [
+            "Health and human well-being",
+            "Finance and economic participation",
+            "Energy and infrastructure",
+            "Housing, land and real estate",
+            "Education and human development",
+            "Labor and productive capacity",
+            "Food, agriculture, air and water",
+            "Natural resources and commodities",
+            "Science and technological development",
+            "Environmental sustainability",
+            "Governance and institutional accountability"
+          ]
+        }
+      },
+      "indicator_ids": {
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "type": "string"
+        }
+      },
+      "review": {
+        "type": "string",
+        "minLength": 1
+      },
+      "provision": {
+        "type": "string"
+      }
+    },
+    "additionalProperties": false
+  }
+}
