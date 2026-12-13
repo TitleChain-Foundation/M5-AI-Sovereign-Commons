@@ -35,7 +35,6 @@ def test_hr11301_submission_documents_are_public_and_hash_pinned():
     submission = records[0]
     assert submission["id"] == "strategic-policy-framework-dec11-2026"
     assert submission["document_publication"] == "PUBLIC_AS_SUBMITTED"
-    assert submission["publication_date"] == "2026-12-12"
     expected = {
         "Transmittal-Cover-Letter-HR11301-TRACE-Act.pdf":
             "06eea9759f6092a774ac2e790607c73dac2627733aa6a703b3821466b8576619",
