@@ -15,8 +15,9 @@
       "congressional_record_inclusion": "NOT_CONFIRMED",
       "original_framework_pages": 9,
       "transmittal_pages": 2,
-      "document_publication": "WITHHELD_PENDING_CLEARANCE",
-      "source_url": null,
+      "document_publication": "PUBLIC_AS_SUBMITTED",
+      "publication_date": "2026-12-12",
+      "source_url": "submissions/2026-12-11-hr11301/",
       "issues": [
         "ai_governance",
         "sovereign_compute",
@@ -25,26 +26,27 @@
         "human_rights",
         "competition"
       ],
-      "note": "Both files match the December 11 sent attachments. An automated reply does not establish review, acceptance or entry in the congressional record.",
+      "note": "Both files match the December 11 sent attachments and are published unchanged for public review. An automated reply does not establish review, acceptance or entry in the congressional record.",
       "bill": "H.R. 11301 (119th Congress)",
       "jurisdiction": "US federal",
       "submitted_by": "TitleChain Foundation & M5Labs",
       "legislative_source": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/html/BILLS-119hr11301ih.htm",
       "legislative_action": "Introduced December 9, 2026 and referred to House Energy and Commerce",
       "delivery": "One automated mailbox response. Delivery to all recipients unverified.",
-      "publication_date": null,
       "documents": [
         {
           "role": "transmittal",
           "pages": 2,
           "sha256": "06eea9759f6092a774ac2e790607c73dac2627733aa6a703b3821466b8576619",
-          "filename": "Transmittal Cover Letter — H.R. 11301 (The TRACE Act).pdf"
+          "filename": "Transmittal Cover Letter — H.R. 11301 (The TRACE Act).pdf",
+          "local_path": "submissions/2026-12-11-hr11301/as-submitted/Transmittal-Cover-Letter-HR11301-TRACE-Act.pdf"
         },
         {
           "role": "framework",
           "pages": 9,
           "sha256": "66ddf6aa441b92c7a8fb0d20140fa395e46919180e8915880def9b7305181e42",
-          "filename": "TitleChain Foundation & M5Labs Strategic Policy Framework.pdf"
+          "filename": "TitleChain Foundation & M5Labs Strategic Policy Framework.pdf",
+          "local_path": "submissions/2026-12-11-hr11301/as-submitted/TitleChain-Foundation-M5Labs-Strategic-Policy-Framework-HR11301.pdf"
         }
       ]
     },

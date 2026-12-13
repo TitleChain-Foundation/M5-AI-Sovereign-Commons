@@ -11,7 +11,7 @@ function apply(){const active=isHome(),main=document.querySelector('main:not(#m5
 <section class="m5-focus-current" aria-labelledby="m5-focus-current-title">
 <h2 id="m5-focus-current-title">On the public record</h2>
 <div class="m5-focus-current-grid">
-<article><p class="m5-focus-label">DECEMBER 11 · SENT EMAIL VERIFIED</p><h3>Accountable synthetic intelligence</h3><p>We sent our TRACE Act framework to congressional offices. Read its recorded status and follow the publication.</p><a href="${root}observatory/">View Foundation submission →</a></article>
+<article><p class="m5-focus-label">DECEMBER 11 · SENT EMAIL VERIFIED · PUBLIC REVIEW COPY</p><h3>Accountable synthetic intelligence</h3><p>TitleChain Foundation and M5Labs submitted the TRACE Act framework for review. Read the submitted documents and recorded status.</p><a href="${root}observatory/submissions/2026-12-11-hr11301/as-submitted/TitleChain-Foundation-M5Labs-Strategic-Policy-Framework-HR11301.pdf">Read submitted framework →</a></article>
 <article><p class="m5-focus-label">PUBLIC LAW 119-155 · IMPLEMENTATION WATCH</p><h3>BAAJA / H.R. 2347</h3><p>Now enacted. Follow continuing questions across energy, land, permitting, survivor justice and economic impacts.</p><a href="${root}global-index/">Explore issues and source history →</a></article>
 <article><p class="m5-focus-label">REGULATORY RECORD</p><h3>SEC public comments</h3><p>Explore existing regulatory submissions, evidence and independent monitoring.</p><a href="${root}sec-observatory/">Open SEC Observatory →</a></article>
 </div></section>
